@@ -1,0 +1,12 @@
+TAP ok start
+TAP ok chapter-card
+TAP ok scene
+TAP ok people
+TAP ok person
+TAP ok terminal
+TAP ok file
+TAP ok gate
+TAP ok accuse
+ACCUSE modal {"scrollH":740,"vh":740,"scrollable":false}
+TAP ok final
+TAP ok ending

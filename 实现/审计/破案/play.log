@@ -1,0 +1,536 @@
+  · tap 进入序章
+  · tap 进入序章现场
+  · tap 场景 A
+  · tap h0_photo
+    drawer h0_photo len=67 acts=["收进卷宗"]
+  · tap h0_photo 收进卷宗
+  · tap h0_power
+    drawer h0_power len=59 acts=["收进卷宗"]
+  · tap h0_power 收进卷宗
+  · tap h0_factory
+    drawer h0_factory len=61 acts=["收进卷宗"]
+  · tap h0_factory 收进卷宗
+  · tap 场景 B
+  · tap h0_server
+    drawer h0_server len=55 acts=["收进卷宗"]
+  · tap h0_server 收进卷宗
+  · tap h0_hand
+    drawer h0_hand len=56 acts=["收进卷宗"]
+  · tap h0_hand 收进卷宗
+  · tap h0_board
+    drawer h0_board len=71 acts=["收进卷宗"]
+  · tap h0_board 收进卷宗
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q0_yao_1
+    answer q0_yao_1 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":865,"qTop":661} fullyVisible=true
+  · tap 关闭人物
+    ask q0_yao_1 asks 0→1 ev 6→7 trust=0
+  · tap 人物
+  · tap 选 wu
+  · tap 问 q0_wu_2
+    answer q0_wu_2 rect={"top":540,"bottom":644,"h":104,"vh":740,"scrollTop":0,"scrollH":892,"qTop":688} fullyVisible=true
+  · tap 关闭人物
+    ask q0_wu_2 asks 1→2 ev 7→8 trust=0
+  · tap 人物
+  · tap 选 chen
+  · tap 问 q0_chen_2
+    answer q0_chen_2 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":865,"qTop":661} fullyVisible=true
+  · tap 关闭人物
+    ask q0_chen_2 asks 2→3 ev 8→9 trust=0
+  · tap 收束
+intro options: ["吴姨厨房还温着一锅汤。","陈迟他蹲在机柜旁边，像在听机器心跳。","长姐她在廊下点烟，烟灰已经很长。"]
+  · tap 先见长姐
+  · tap 推进 → 闸门
+  · tap 故意选错 A
+    WRONG gate A feedback="故障会留下重启记录。那三分钟没有重启，只有空白。" misjudge=1
+  · tap 选 B
+  · tap 关掉扬声器
+CH0 done: evidence=9 misjudge=1 trust=0 suspicion=0 ms=7657 clicks=34
+CH0 evidence: E_PHOTO,E_POWER,E_FACTORY,E_SERVER,E_BLINK,E_RULES,E_GAP,E_LIGHT,E_CLOCK
+  · tap 进入第一章
+  · tap 进入一章现场
+  · tap 场景 A
+  · tap h1_quota
+    drawer h1_quota len=57 acts=["收进卷宗"]
+  · tap h1_quota 收进卷宗
+  · tap h1_call
+    drawer h1_call len=73 acts=["收进卷宗"]
+  · tap h1_call 收进卷宗
+  · tap h1_bag
+    drawer h1_bag len=62 acts=["收进卷宗"]
+  · tap h1_bag 收进卷宗
+  · tap h1_roster
+    drawer h1_roster len=71 acts=["收进卷宗"]
+  · tap h1_roster 收进卷宗
+  · tap h1_panel
+    drawer h1_panel len=72 acts=["收进卷宗"]
+  · tap h1_panel 收进卷宗
+  · tap h1_door
+    drawer h1_door len=68 acts=["收进卷宗"]
+  · tap h1_door 收进卷宗
+  · tap h1_service
+    drawer h1_service len=69 acts=["收进卷宗"]
+  · tap h1_service 收进卷宗
+  · tap h1_mute
+    drawer h1_mute len=79 acts=["收进卷宗"]
+  · tap h1_mute 收进卷宗
+  · tap 场景 B
+  · tap h1_med
+    drawer h1_med len=61 acts=["继续"]
+  · tap h1_med → 选择
+    choice rec #0 of ["给长姐她需要它。她也会记住你给了","给大哥他会把它压下来，也会记住你","自己留下谁也不给。你还没想好站哪"] from h1_med
+  · tap h1_letter
+    drawer h1_letter len=68 acts=["收进卷宗"]
+  · tap h1_letter 收进卷宗
+  · tap h1_note
+    drawer h1_note len=61 acts=["收进卷宗"]
+  · tap h1_note 收进卷宗
+  · tap 人物
+  · tap 选 gu
+  · tap 问 q1_gu_2
+    answer q1_gu_2 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":969,"qTop":715} fullyVisible=true
+    choice prompt: gu
+  · tap 打开抉择 gu
+    choice gu #0 of ["帮她隐瞒把病历收好。她欠你一次。","不帮你不想在第一天就欠任何人。"] from q1_gu_2
+    ask q1_gu_2 asks 0→1 ev 18→18 trust=1
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q1_yao_1
+    answer q1_yao_1 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":919,"qTop":715} fullyVisible=true
+  · tap 关闭人物
+    ask q1_yao_1 asks 1→2 ev 18→19 trust=1
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q1_yao_3
+    answer q1_yao_3 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":946,"qTop":742} fullyVisible=true
+    choice prompt: shoe
+  · tap 打开抉择 shoe
+    choice shoe #0 of ["替她隐瞒不在这里说破。她会在别的","当众说破让所有人听见。她会记住，"] from q1_yao_3
+    ask q1_yao_3 asks 2→3 ev 19→19 trust=2
+  · tap 人物
+  · tap 选 chen
+  · tap 问 q1_chen_1
+    answer q1_chen_1 rect={"top":540,"bottom":617,"h":77,"vh":740,"scrollTop":0,"scrollH":865,"qTop":661} fullyVisible=true
+  · tap 关闭人物
+    ask q1_chen_1 asks 3→4 ev 19→19 trust=2
+  · tap 人物
+  · tap 选 wu
+  · tap 问 q1_wu_3
+    answer q1_wu_3 rect={"top":540,"bottom":644,"h":104,"vh":740,"scrollTop":0,"scrollH":865,"qTop":661} fullyVisible=true
+  · tap 关闭人物
+    ask q1_wu_3 asks 4→5 ev 19→19 trust=2
+  · tap 人物
+  · tap 选 yao
+    confront available on yao: true
+  · tap 对质 排班表
+  · tap 关闭
+  · tap 衡
+  · tap 调取 p1_call
+    pull p1_call suspicion=1
+  · tap 关闭衡
+  · tap 卷宗
+  · tap E_CALL1
+  · tap E_SCENE1
+  · tap 合成
+    synth E_CALL1+E_SCENE1 => {"msg":"推论成立：DED1 · 无人房","ded":["DED1"]}
+  · tap 关闭卷宗
+  · tap 指认
+  · tap 故意错指认
+  · tap 确认（错）
+    WRONG accuse feedback="通风口尺寸不够，螺丝上全是灰。 你还能再问一个人。" misjudge=2 asks=4 bonusAsk=true
+  · tap 手法 正确项
+  · tap 确认
+  · tap 凶手 正确项
+  · tap 确认
+  · tap 动机 正确项
+  · tap 确认
+CH1 done: evidence=20 misjudge=2 trust=2 suspicion=1 ded=["DED1"] ms=14670 clicks=70
+CH1 flags: {"introWu":false,"introChen":false,"introYao":true,"introDone":true,"speakerChosen":true,"speakerOff":true,"recToYao":true,"recToXing":false,"recToSelf":false,"coveredYao":true,"guAlly":true,"yaoAlibi":true,"confrontedYao":true,"bonusAsk":true}
+  · tap 进入第二章
+  · tap 进入二章现场
+  · tap 场景 A
+  · tap C2.H1
+    drawer C2.H1 len=90 acts=["收进卷宗"]
+  · tap C2.H1 收进卷宗
+  · tap C2.H2
+    drawer C2.H2 len=155 acts=["收进卷宗"]
+  · tap C2.H2 收进卷宗
+  · tap C2.H3
+    drawer C2.H3 len=90 acts=["收进卷宗"]
+  · tap C2.H3 收进卷宗
+  · tap C2.H4
+    drawer C2.H4 len=106 acts=["收进卷宗"]
+  · tap C2.H4 收进卷宗
+  · tap C2.H9
+    drawer C2.H9 len=96 acts=["收进卷宗"]
+  · tap C2.H9 收进卷宗
+  · tap C2.HA
+    drawer C2.HA len=76 acts=["收进卷宗"]
+  · tap C2.HA 收进卷宗
+  · tap 场景 B
+  · tap C2.H5
+    drawer C2.H5 len=86 acts=["继续"]
+  · tap C2.H5 → 选择
+    choice trust #1 of ["当众公开让三房都看见。二房会立刻","先压下来留在手里。你还没想好给谁","只给砚霜让监察人先看。她会记住这"] from C2.H5
+  · tap C2.H6
+    drawer C2.H6 len=108 acts=["继续"]
+  · tap C2.H6 → 选择
+    choice freeze #1 of ["支持冻结先把局面稳住。沈昭会恨你","反对冻结让沈昭保留资格。二房会记"] from C2.H6
+  · tap C2.H7
+    drawer C2.H7 len=106 acts=["收进卷宗"]
+  · tap C2.H7 收进卷宗
+  · tap C2.H8
+    drawer C2.H8 len=96 acts=["收进卷宗"]
+  · tap C2.H8 收进卷宗
+  · tap C2.HB
+    drawer C2.HB len=76 acts=["收进卷宗"]
+  · tap C2.HB 收进卷宗
+CH2 choices after hotspots: {"trustHidden":true,"freeze":true,"zhaoAlly":true}
+  · tap 人物
+  · tap 选 he
+  · tap 问 q2_he_4
+    answer q2_he_4 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":977,"qTop":723} fullyVisible=true
+  · tap 关闭人物
+    ask q2_he_4 asks 0→1 ev 28→28 trust=3
+  · tap 人物
+  · tap 选 shuang
+  · tap 问 q2_shuang_1
+    answer q2_shuang_1 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":950,"qTop":696} fullyVisible=true
+  · tap 关闭人物
+    ask q2_shuang_1 asks 1→2 ev 28→28 trust=3
+  · tap 人物
+  · tap 选 shuang
+  · tap 问 q2_shuang_4
+    answer q2_shuang_4 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":977,"qTop":723} fullyVisible=true
+    choice prompt: rumor
+  · tap 打开抉择 rumor
+    choice rumor #0 of ["告诉长姐她会去查。也会知道你站在","压下来不让它进会议室。"] from q2_shuang_4
+    ask q2_shuang_4 asks 2→3 ev 28→28 trust=3
+  · tap 人物
+  · tap 选 gu
+  · tap 问 q2_gu_3
+    answer q2_gu_3 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":873,"qTop":669} fullyVisible=true
+  · tap 关闭人物
+    ask q2_gu_3 asks 3→4 ev 28→28 trust=3
+  · tap 人物
+  · tap 选 xing
+  · tap 问 q2_xing_2
+    answer q2_xing_2 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":873,"qTop":669} fullyVisible=true
+  · tap 关闭人物
+    ask q2_xing_2 asks 4→5 ev 28→28 trust=3
+  · tap 人物
+  · tap 选 he
+    confront available on he: true
+  · tap 对质 通话记录
+  · tap 关闭
+  · tap 卷宗
+  · tap E_ECHO
+  · tap E_WATCH
+  · tap 合成
+    synth E_ECHO+E_WATCH => {"msg":"推论成立：DED2 · 同一秒","ded":["DED1","DED2"]}
+  · tap 关闭卷宗
+  · tap 卷宗
+  · tap E_BOARD
+  · tap E_WILL
+  · tap 合成
+    synth E_BOARD+E_WILL => {"msg":"这两张纸还拼不到一起。","ded":["DED1","DED2"]}
+  · tap 关闭卷宗
+  · tap 指认
+  · tap 故意错指认
+  · tap 确认（错）
+    WRONG accuse feedback="浴室里没有第二个人的步频。声音来自头顶的喇叭，不是喉咙。" misjudge=3 asks=5 bonusAsk=true
+  · tap 手法 正确项
+  · tap 确认
+  · tap 凶手 正确项
+  · tap 确认
+  · tap 动机 正确项
+  · tap 确认
+CH2 done: evidence=29 misjudge=3 trust=3 suspicion=1 ded=["DED1","DED2"] ms=14484 clicks=70
+CH2 flags: {"introWu":false,"introChen":false,"introYao":true,"introDone":true,"speakerChosen":true,"speakerOff":true,"recToYao":true,"recToXing":false,"recToSelf":false,"coveredYao":true,"guAlly":true,"yaoAlibi":true,"confrontedYao":true,"bonusAsk":true,"trustHidden":true,"freezeNo":true,"zhaoAlly":true,"heCaught":true,"fakeRumorAsked":true,"rumorTold":true,"guAlibi2":true,"xingTrust":true,"confronted_2":true}
+  · tap 进入第三章
+  · tap 进入三章现场
+  · tap 场景 A
+  · tap C3.H1
+    drawer C3.H1 len=94 acts=["收进卷宗"]
+  · tap C3.H1 收进卷宗
+  · tap C3.H2
+    drawer C3.H2 len=106 acts=["收进卷宗"]
+  · tap C3.H2 收进卷宗
+  · tap C3.H3
+    drawer C3.H3 len=114 acts=["收进卷宗"]
+  · tap C3.H3 收进卷宗
+  · tap C3.H4
+    drawer C3.H4 len=126 acts=["收进卷宗"]
+  · tap C3.H4 收进卷宗
+  · tap C3.H5
+    drawer C3.H5 len=106 acts=["收进卷宗"]
+  · tap C3.H5 收进卷宗
+  · tap 场景 B
+  · tap C3.H6
+    drawer C3.H6 len=90 acts=["继续"]
+  · tap C3.H6 → 选择
+    choice recording #1 of ["当众公开让所有人听见。没有退路。","先藏起来等一个更合适的时刻。"] from C3.H6
+  · tap C3.H7
+    drawer C3.H7 len=82 acts=["收进卷宗"]
+  · tap C3.H7 收进卷宗
+  · tap C3.H8
+    drawer C3.H8 len=94 acts=["收进卷宗"]
+  · tap C3.H8 收进卷宗
+  · tap C3.H9
+    drawer C3.H9 len=110 acts=["收进卷宗"]
+  · tap C3.H9 收进卷宗
+  · tap C3.H10
+    drawer C3.H10 len=91 acts=["收进卷宗"]
+  · tap C3.H10 收进卷宗
+  · tap C3.H11
+    drawer C3.H11 len=104 acts=["继续"]
+  · tap C3.H11 → 选择
+    choice zhao #0 of ["支持她让她坐到桌子边。","不支持今晚不站队。"] from C3.H11
+  · tap 人物
+  · tap 选 zhao
+  · tap 问 q3_zhao_2
+    answer q3_zhao_2 rect={"top":540,"bottom":686,"h":146,"vh":740,"scrollTop":0,"scrollH":934,"qTop":730} fullyVisible=true
+  · tap 关闭人物
+    ask q3_zhao_2 asks 0→1 ev 39→39 trust=3
+  · tap 人物
+  · tap 选 xing
+  · tap 问 q3_xing_1
+    answer q3_xing_1 rect={"top":540,"bottom":644,"h":104,"vh":740,"scrollTop":0,"scrollH":865,"qTop":661} fullyVisible=true
+  · tap 关闭人物
+    ask q3_xing_1 asks 1→2 ev 39→39 trust=3
+  · tap 人物
+  · tap 选 xing
+  · tap 问 q3_xing_3
+    answer q3_xing_3 rect={"top":540,"bottom":678,"h":138,"vh":740,"scrollTop":0,"scrollH":953,"qTop":749} fullyVisible=true
+  · tap 关闭人物
+    ask q3_xing_3 asks 2→3 ev 39→39 trust=3
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q3_yao_1
+    answer q3_yao_1 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":873,"qTop":669} fullyVisible=true
+  · tap 关闭人物
+    ask q3_yao_1 asks 3→4 ev 39→39 trust=3
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q3_yao_3
+    answer q3_yao_3 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":927,"qTop":723} fullyVisible=true
+    choice prompt: yaoAccuse
+  · tap 打开抉择 yaoAccuse
+    choice yaoAccuse #1 of ["当众指认她会记住。信任 -1。","替她隐瞒不在今晚说。信任 +1。"] from q3_yao_3
+    ask q3_yao_3 asks 4→5 ev 39→39 trust=3
+  · tap 人物
+  · tap 选 xing
+    confront available on xing: true
+  · tap 对质 沈昭目击
+  · tap 关闭
+  · tap 卷宗
+  · tap E_REGEn
+  · tap E_MAINT
+  · tap 合成
+    synth E_REGEn+E_MAINT => {"msg":"推论成立：DED3 · 早到十五分钟","ded":["DED1","DED2","DED3"]}
+  · tap 关闭卷宗
+  · tap 指认
+  · tap 故意错指认
+  · tap 确认（错）
+    WRONG accuse feedback="后备箱里有行李箱、假行程和一张手写的「失踪说明」。他不是去死的。" misjudge=4 asks=5 bonusAsk=true
+  · tap 手法 正确项
+  · tap 确认
+  · tap 凶手 正确项
+  · tap 确认
+  · tap 动机 正确项
+  · tap 确认
+CH3 done: evidence=40 misjudge=4 trust=3 suspicion=1 ded=["DED1","DED2","DED3"] ms=14039 clicks=65
+CH3 flags: {"introWu":false,"introChen":false,"introYao":true,"introDone":true,"speakerChosen":true,"speakerOff":true,"recToYao":true,"recToXing":false,"recToSelf":false,"coveredYao":true,"guAlly":true,"yaoAlibi":true,"confrontedYao":true,"bonusAsk":true,"trustHidden":true,"freezeNo":true,"zhaoAlly":true,"heCaught":true,"fakeRumorAsked":true,"rumorTold":true,"guAlibi2":true,"xingTrust":true,"confronted_2":true,"recordingHidden":true,"zhaoSawXing":true,"xingClaimsOffice":true,"xingDeniedCellar":true,"yaoVoiceAdmitted":true,"yaoShielded":true,"confronted_3":true}
+  · tap 进入第四章
+  · tap 进入四章现场
+  · tap 场景 A
+  · tap C4.H1
+    drawer C4.H1 len=108 acts=["收进卷宗"]
+  · tap C4.H1 收进卷宗
+  · tap C4.H2
+    drawer C4.H2 len=86 acts=["收进卷宗"]
+  · tap C4.H2 收进卷宗
+  · tap C4.H3
+    drawer C4.H3 len=76 acts=["收进卷宗"]
+  · tap C4.H3 收进卷宗
+  · tap C4.H4
+    drawer C4.H4 len=80 acts=["收进卷宗"]
+  · tap C4.H4 收进卷宗
+  · tap C4.H5
+    drawer C4.H5 len=81 acts=["收进卷宗"]
+  · tap C4.H5 收进卷宗
+  · tap C4.H6
+    drawer C4.H6 len=85 acts=["收进卷宗"]
+  · tap C4.H6 收进卷宗
+  · tap C4.H12
+    drawer C4.H12 len=92 acts=["收进卷宗"]
+  · tap C4.H12 收进卷宗
+  · tap C4.H13
+    drawer C4.H13 len=101 acts=["收进卷宗"]
+  · tap C4.H13 收进卷宗
+  · tap C4.H14
+    drawer C4.H14 len=85 acts=["收进卷宗"]
+  · tap C4.H14 收进卷宗
+  · tap C4.H15
+    drawer C4.H15 len=91 acts=["收进卷宗"]
+  · tap C4.H15 收进卷宗
+  · tap C4.H16
+    drawer C4.H16 len=77 acts=["收进卷宗"]
+  · tap C4.H16 收进卷宗
+  · tap 场景 B
+  · tap C4.H7
+    drawer C4.H7 len=82 acts=["收进卷宗"]
+  · tap C4.H7 收进卷宗
+  · tap C4.H8
+    drawer C4.H8 len=85 acts=["收进卷宗"]
+  · tap C4.H8 收进卷宗
+  · tap C4.H9
+    drawer C4.H9 len=84 acts=["收进卷宗"]
+  · tap C4.H9 收进卷宗
+  · tap C4.H10
+    drawer C4.H10 len=84 acts=["收进卷宗"]
+  · tap C4.H10 收进卷宗
+  · tap C4.H11
+    drawer C4.H11 len=87 acts=["收进卷宗"]
+  · tap C4.H11 收进卷宗
+  · tap C4.H17
+    drawer C4.H17 len=83 acts=["收进卷宗"]
+  · tap C4.H17 收进卷宗
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q4_yao_2
+    answer q4_yao_2 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":1078,"qTop":874} fullyVisible=true
+    choice prompt: pause
+  · tap 打开抉择 pause
+    choice pause #0 of ["承认把这句话说出口。信任 +1。","否认继续把它埋着。信任 -1。"] from q4_yao_2
+    ask q4_yao_2 asks 0→1 ev 56→56 trust=3
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q4_yao_3
+    answer q4_yao_3 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":1078,"qTop":874} fullyVisible=true
+    choice prompt: birth
+  · tap 打开抉择 birth
+    choice birth #0 of ["告诉她她有权知道。信任 +1。","隐瞒今晚不说。"] from q4_yao_3
+    ask q4_yao_3 asks 1→2 ev 56→56 trust=3
+  · tap 人物
+  · tap 选 gu
+  · tap 问 q4_gu_1
+    answer q4_gu_1 rect={"top":540,"bottom":678,"h":138,"vh":740,"scrollTop":0,"scrollH":926,"qTop":722} fullyVisible=true
+  · tap 关闭人物
+    ask q4_gu_1 asks 2→3 ev 56→56 trust=3
+  · tap 人物
+  · tap 选 he
+  · tap 问 q4_he_2
+    answer q4_he_2 rect={"top":540,"bottom":678,"h":138,"vh":740,"scrollTop":0,"scrollH":953,"qTop":749} fullyVisible=true
+    choice prompt: shuangAccounts
+  · tap 打开抉择 shuangAccounts
+    choice shuangAccounts #0 of ["还给砚霜让她自己决定怎么用。","当众公开让二房无路可退。","换一份假材料把水搅浑。"] from q4_he_2
+    ask q4_he_2 asks 3→4 ev 56→56 trust=3
+  · tap 人物
+  · tap 选 chen
+  · tap 问 q4_chen_1
+    answer q4_chen_1 rect={"top":540,"bottom":678,"h":138,"vh":740,"scrollTop":0,"scrollH":926,"qTop":722} fullyVisible=true
+  · tap 关闭人物
+    ask q4_chen_1 asks 4→5 ev 56→56 trust=3
+  · tap 卷宗
+  · tap E_ORIGIN06
+  · tap E_DELETE
+  · tap 合成
+    synth E_ORIGIN06+E_DELETE => {"msg":"推论成立：DED4 · 喂养","ded":["DED1","DED2","DED3","DED4"]}
+  · tap 关闭卷宗
+  · tap 卷宗
+  · tap E_BIRTH
+  · tap E_SWITCH
+  · tap 合成
+    synth E_BIRTH+E_SWITCH => {"msg":"推论成立：DED5 · 第二个名字","ded":["DED1","DED2","DED3","DED4","DED5"]}
+  · tap 关闭卷宗
+  · tap 卷宗
+  · tap E_BOARD
+  · tap E_WILLPAGE
+  · tap 合成
+    synth E_BOARD+E_WILLPAGE => {"msg":"推论成立：DED6 · 第 7 条","ded":["DED1","DED2","DED3","DED4","DED5","DED6"]}
+  · tap 关闭卷宗
+  · tap 推进 → 闸门
+  · tap 故意选错 A
+    WRONG gate A feedback="一个人关灯，不会让另一个人从楼梯上摔下去。" misjudge=5
+  · tap 选 C
+CH4 done: evidence=56 misjudge=5 trust=3 suspicion=1 ded=["DED1","DED2","DED3","DED4","DED5","DED6"] ms=18250 clicks=77
+CH4 flags: {"introWu":false,"introChen":false,"introYao":true,"introDone":true,"speakerChosen":true,"speakerOff":true,"recToYao":true,"recToXing":false,"recToSelf":false,"coveredYao":true,"guAlly":true,"yaoAlibi":true,"confrontedYao":true,"bonusAsk":true,"trustHidden":true,"freezeNo":true,"zhaoAlly":true,"heCaught":true,"fakeRumorAsked":true,"rumorTold":true,"guAlibi2":true,"xingTrust":true,"confronted_2":true,"recordingHidden":true,"zhaoSawXing":true,"xingClaimsOffice":true,"xingDeniedCellar":true,"yaoVoiceAdmitted":true,"yaoShielded":true,"confronted_3":true,"admitPause":true,"pauseAdmitted":true,"shutdownAsked":true,"yaoKnowsBirth":true,"birthKnown":true,"shuangAlly":true,"chenSon":true}
+  · tap 进入终章
+  · tap 进入终章现场
+  · tap 场景 A
+  · tap C5.H1
+    drawer C5.H1 len=97 acts=["收进卷宗"]
+  · tap C5.H1 收进卷宗
+  · tap C5.H2
+    drawer C5.H2 len=95 acts=["收进卷宗"]
+  · tap C5.H2 收进卷宗
+  · tap C5.H3
+    drawer C5.H3 len=88 acts=["收进卷宗"]
+  · tap C5.H3 收进卷宗
+  · tap C5.H4
+    drawer C5.H4 len=112 acts=["收进卷宗"]
+  · tap C5.H4 收进卷宗
+  · tap 场景 B
+  · tap C5.H5
+    drawer C5.H5 len=114 acts=["收进卷宗"]
+  · tap C5.H5 收进卷宗
+  · tap C5.H6
+    drawer C5.H6 len=88 acts=["收进卷宗"]
+  · tap C5.H6 收进卷宗
+  · tap C5.H7
+    drawer C5.H7 len=83 acts=["收进卷宗"]
+  · tap C5.H7 收进卷宗
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q5_yao_1
+    answer q5_yao_1 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":997,"qTop":793} fullyVisible=true
+  · tap 关闭人物
+    ask q5_yao_1 asks 0→1 ev 60→60 trust=3
+  · tap 人物
+  · tap 选 yao
+  · tap 问 q5_yao_3
+    answer q5_yao_3 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":997,"qTop":793} fullyVisible=true
+  · tap 关闭人物
+    ask q5_yao_3 asks 1→2 ev 60→60 trust=3
+  · tap 人物
+  · tap 选 chen
+  · tap 问 q5_chen_2
+    answer q5_chen_2 rect={"top":540,"bottom":678,"h":138,"vh":740,"scrollTop":0,"scrollH":926,"qTop":722} fullyVisible=true
+  · tap 关闭人物
+    ask q5_chen_2 asks 2→3 ev 60→60 trust=3
+  · tap 人物
+  · tap 选 shuang
+  · tap 问 q5_shuang_1
+    answer q5_shuang_1 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":900,"qTop":696} fullyVisible=true
+  · tap 关闭人物
+    ask q5_shuang_1 asks 3→4 ev 60→60 trust=3
+  · tap 人物
+  · tap 选 gu
+  · tap 问 q5_gu_2
+    answer q5_gu_2 rect={"top":540,"bottom":652,"h":112,"vh":740,"scrollTop":0,"scrollH":873,"qTop":669} fullyVisible=true
+  · tap 关闭人物
+    ask q5_gu_2 asks 4→5 ev 60→60 trust=3
+  · tap 推进
+  · tap 故意选错 B
+    CH5 gate wrong feedback="你成了第四个被点名的人。全场只记住一句「建议：退出」。"
+  · tap 选 C
+  · tap 故意错指认
+  · tap 确认（错）
+    WRONG accuse feedback="她杀了顾清和与周砚。酒窖那一条命不是她的。（尾段：大哥把那两起也一起认了，庭上他一直看着她。）" misjudge=7 asks=5 bonusAsk=true
+  · tap 第一动手者 正确项
+  · tap 确认
+  · tap 五年前的责任 正确项
+  · tap 确认
+  · tap 椅子 正确项
+  · tap 确认
+FINAL options: ["A:提交审计换掉算法，留下系统。","B:拔掉电源让这个家体面地结束。","C:念出 2006问它：那三分钟里，你念到哪一句了。","D:留在静园今天不结案。","E:与长姐合作先关掉它，再谈谁坐那把椅子。"] variantLine=FINAL CHOICE · V1
+CH5 pre-final: evidence=60 ded=["DED1","DED2","DED3","DED4","DED5","DED6"] misjudge=7 suspicion=1 trust=3
+  · tap 最终选 E
+ENDING E: {"title":"共犯","kicker":"END 06 · V1","small":["长姐在花房等我。顾湘把父亲的信留在桌上。沈昭拒绝了基金会，带着录音走了。","结局 N06 · 误判 7 · 被怀疑度 1"]}
+CH5 done: ms=10104 clicks=48
+FINAL STATE: {"ev":60,"ded":["DED1","DED2","DED3","DED4","DED5","DED6"],"misjudge":7,"suspicion":1,"trust":3,"final":"E"}
+TOTAL clicks=372 total ms=79787
+ERRORS none
+BADHTTP none

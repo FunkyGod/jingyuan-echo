@@ -1,0 +1,6 @@
+node_modules/
+.tmp/
+video-raw/
+.DS_Store
+Thumbs.db
+*.log.tmp

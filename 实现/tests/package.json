@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "description": "《静园回声》序章+一章原型验证脚本（需要先启动 http://127.0.0.1:8765/）",
+  "scripts": {
+    "walkthrough": "node walkthrough.js",
+    "deep": "node deep-test.js",
+    "save": "node save-test.js",
+    "edge": "node edge-test.js",
+    "layout": "node layout-test.js",
+    "all": "node all-chapters.js"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

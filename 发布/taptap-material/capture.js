@@ -1,0 +1,123 @@
+const { chromium } = require('playwright-core');
+const fs = require('fs');
+const OUT = (__dirname + '/screenshots');
+(async () => {
+  const browser = await chromium.launch({ executablePath: (process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'), headless: true, args: ['--no-sandbox'] });
+  const page = await browser.newPage({ viewport: { width: 360, height: 740 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
+  const errors = [];
+  page.on('pageerror', e => errors.push('PAGEERROR ' + e.message));
+  page.on('console', m => { if (m.type() === 'error' && !m.text().includes('favicon')) errors.push('CONSOLE ' + m.text()); });
+  const shot = async (n) => { await page.waitForTimeout(350); await page.screenshot({ path: OUT + '/' + n + '.png' }); console.log('shot', n); };
+  await page.goto('http://127.0.0.1:8765/', { waitUntil: 'networkidle' });
+  await page.evaluate(() => localStorage.clear());
+  await page.reload({ waitUntil: 'networkidle' });
+  await page.waitForTimeout(400);
+  await shot('01-start');
+  await page.click('[data-action="new"]');
+  await page.waitForSelector('[data-action="enter"]');
+  await page.waitForTimeout(400);
+  await shot('02-chapter-card');
+  await page.click('[data-action="enter"]');
+  await page.waitForSelector('[data-hotspot="h0_photo"]');
+  await page.waitForTimeout(600);
+  await shot('03-explore-hall');
+  const closeDrawer = async () => {
+    if (await page.locator('#drawer.is-open [data-action="hotspot-choice"]').count()) {
+      await page.click('#drawer.is-open [data-action="hotspot-choice"]');
+    } else {
+      await page.click('#drawer.is-open [data-action="close-drawer"]');
+    }
+    await page.waitForTimeout(250);
+  };
+  const visit = async (id) => {
+    await page.click('[data-hotspot="' + id + '"]');
+    await page.waitForSelector('#drawer.is-open');
+    await page.waitForTimeout(160);
+    await closeDrawer();
+  };
+  // capture drawer opened on a hotspot with text
+  await page.click('[data-hotspot="h0_photo"]');
+  await page.waitForSelector('#drawer.is-open');
+  await page.waitForTimeout(400);
+  await shot('04-hotspot-evidence');
+  await closeDrawer();
+  for (const id of ['h0_power','h0_factory']) await visit(id);
+  await page.click('[data-loc="B"]');
+  await page.waitForSelector('[data-hotspot="h0_server"]');
+  await page.waitForTimeout(400);
+  await shot('05-explore-study');
+  for (const id of ['h0_server','h0_hand','h0_board']) await visit(id);
+  await page.click('[data-action="advance"]');
+  await page.waitForSelector('[data-choice="intro"]');
+  await page.click('[data-choice="intro"][data-opt="2"]');
+  await page.waitForTimeout(300);
+  await page.click('[data-nav="people"]');
+  await page.waitForSelector('[data-person="yao"]');
+  await page.click('[data-person="yao"]');
+  await page.waitForSelector('[data-person-q="q0_yao_1"]');
+  await page.click('[data-person-q="q0_yao_1"]');
+  await page.waitForSelector('.q-answer');
+  await page.waitForTimeout(400);
+  await shot('06-interrogate');
+  await page.click('[data-action="close-modal"]');
+  await page.waitForTimeout(300);
+  await page.click('[data-action="advance"]');
+  await page.waitForSelector('[data-gate="B"]');
+  await page.click('[data-gate="B"]');
+  await page.waitForSelector('[data-action="to-ch1"]');
+  await page.click('[data-action="speaker"][data-off="1"]');
+  await page.click('[data-action="to-ch1"]');
+  await page.waitForSelector('[data-action="enter"]');
+  await page.click('[data-action="enter"]');
+  await page.waitForSelector('[data-hotspot="h1_quota"]');
+  for (const id of ['h1_quota','h1_call','h1_bag','h1_roster','h1_panel','h1_door','h1_service','h1_mute']) await visit(id);
+  await page.click('[data-loc="B"]');
+  await page.waitForSelector('[data-hotspot="h1_med"]');
+  await page.click('[data-hotspot="h1_med"]');
+  await page.waitForSelector('#drawer.is-open [data-action="hotspot-choice"]');
+  await page.click('#drawer.is-open [data-action="hotspot-choice"]');
+  await page.waitForSelector('#modal [data-choice="rec"]');
+  await page.click('#modal [data-choice="rec"][data-opt="0"]');
+  await page.waitForTimeout(250);
+  for (const id of ['h1_letter','h1_note']) await visit(id);
+  // terminal
+  await page.click('[data-nav="ai"]');
+  await page.waitForSelector('[data-pull="p1_call"]');
+  await page.click('[data-pull="p1_call"]');
+  await page.waitForSelector('.terminal-lines');
+  await page.waitForTimeout(400);
+  await shot('07-ai-terminal');
+  await page.click('[data-action="close-modal"]');
+  // dossier + synth
+  await page.click('[data-nav="file"]');
+  await page.waitForSelector('[data-ev="E_CALL1"]');
+  await page.click('[data-ev="E_CALL1"]');
+  await page.click('[data-ev="E_SCENE1"]');
+  await page.click('[data-action="synth"]');
+  await page.waitForSelector('.ded-item');
+  await page.waitForTimeout(400);
+  await shot('08-dossier-synth');
+  await page.click('[data-action="close-modal"]');
+  // person choice
+  await page.click('[data-nav="people"]');
+  await page.waitForSelector('[data-person="gu"]');
+  await page.click('[data-person="gu"]');
+  await page.waitForSelector('[data-person-q="q1_gu_2"]');
+  await page.click('[data-person-q="q1_gu_2"]');
+  await page.waitForSelector('.q-answer');
+  await page.waitForTimeout(300);
+  await shot('09-interrogate-ch1');
+  await page.click('#modal [data-choice="gu"]');
+  await page.waitForSelector('#modal [data-choice="gu"][data-opt="0"]');
+  await page.click('#modal [data-choice="gu"][data-opt="0"]');
+  await page.waitForTimeout(400);
+  // accusation
+  await page.click('[data-action="advance"]');
+  await page.waitForSelector('[data-accuse="0"]');
+  await page.waitForTimeout(400);
+  await shot('10-accusation');
+  const st = await page.evaluate(() => window.__game.state());
+  console.log('STATE', JSON.stringify({chapter: st.chapter, phase: st.phase, evidence: st.evidence.length}));
+  console.log('ERRORS', errors.length ? errors.join(' | ') : 'none');
+  await browser.close();
+})().catch(e => { console.error('FAIL', e.stack || e.message); process.exit(1); });

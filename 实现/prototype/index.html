@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <title>静园回声 · 序章与第一章</title>
+  <link rel="icon" href="./assets/svg/ui_evidence_v01.svg" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <div id="app" class="app">
+    <div id="bg-layer" class="bg-layer" aria-hidden="true"></div>
+
+    <div id="boot" class="boot">
+      <div class="boot-mark">静园</div>
+      <h1 class="boot-title">静园回声</h1>
+      <p class="boot-sub">我爸的 AI 在判人，我妈的 AI 在听。</p>
+      <p class="boot-loading">正在整理卷宗<span class="dots">…</span></p>
+    </div>
+
+    <header id="hud" class="hud is-hidden">
+      <div class="hud-left">
+        <div id="hud-chapter" class="hud-chapter">序章 · 门</div>
+        <div id="hud-place" class="hud-place">D0 · 雨夜 21:10</div>
+        <div id="hud-stats" class="hud-stats"></div>
+      </div>
+      <div class="hud-right">
+        <button id="sound-btn" class="icon-btn" type="button" aria-label="声音开关">
+          <span class="sound-on">声</span><span class="sound-off">静</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="screen" class="screen"></main>
+
+    <nav id="nav" class="nav is-hidden" aria-label="主要操作">
+      <button class="nav-btn is-active" type="button" data-nav="scene">
+        <span class="nav-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M4 9h16M9 9v11" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+        <span class="nav-label">现场</span>
+      </button>
+      <button class="nav-btn" type="button" data-nav="people">
+        <span class="nav-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M5.5 20c.6-4 2.8-6 6.5-6s5.9 2 6.5 6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+        <span class="nav-label">人物</span>
+      </button>
+      <button class="nav-btn" type="button" data-nav="ai">
+        <span class="nav-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5h16v12H4z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 9h8M8 13h5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M9 21h6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+        <span class="nav-label">衡</span>
+      </button>
+      <button class="nav-btn" type="button" data-nav="file">
+        <span class="nav-ico" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M5 4h10l4 4v12H5z" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M15 4v5h5M8 13h8M8 17h6" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>
+        </span>
+        <span class="nav-label">卷宗</span>
+      </button>
+    </nav>
+
+    <div id="drawer" class="drawer is-hidden" role="dialog" aria-modal="true" aria-label="细节">
+      <div class="drawer-grip" aria-hidden="true"></div>
+      <div id="drawer-content" class="drawer-content"></div>
+    </div>
+
+    <div id="modal" class="modal is-hidden" role="dialog" aria-modal="true" aria-label="全屏面板">
+      <div id="modal-content" class="modal-content"></div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <noscript><div class="noscript">这个工具需要启用 JavaScript。</div></noscript>
+  <script src="./js/data.js"></script>
+  <script src="./js/ch2.js"></script>
+  <script src="./js/ch3.js"></script>
+  <script src="./js/ch4.js"></script>
+  <script src="./js/ch5.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

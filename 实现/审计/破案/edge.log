@@ -1,0 +1,9 @@
+GATE-REPEAT same wrong option: first=1 afterReopen=2 afterReload=3 (设计：闸门未确认前退出/重复不应重复计)
+ACCUSE close/reopen: after1correct=ACCUSATION 2 / 3 reopen=ACCUSATION 1 / 3 misjudge=0 (正确格是否保留)
+ACCUSE wrong feedbacks(ch1 step1)=["通风口尺寸不够，螺丝上全是灰。","他刚叫了人来，而且出诊包被人挪过。"]
+ENDING PAGE {"title":"在","smalls":["长姐把流程单折起来，塞进我的口袋。顾湘把信放在桌上。沈昭按下播放键。","结局 N01 · 误判 1 · 被怀疑度 2"],"textLen":654,"ls":["jingyuan_proto_v1"],"lsAll":"{\"jingyuan_proto_v1\":\"{\\\"v\\\":1,\\\"chapter\\\":5,\\\"scene\\\":\\\"A\\\",\\\"phase\\\":\\\"ending\\\",\\\"evidence\\\":[\\\"E_FLOW\\\",\\\"E_BLINK\\\",\\\"E_SAMPLE\\\",\\\"E_VOTE\\\",\\\"E_KEY\\\",\\\"E_BIRTH\\\",\\\"E_BOARD\\\"],\\\"deductions\\\":[\\\"DED1\\\",\\\"DED2\\\",\\\"DED3\\\",\\\"DED4\\\"],\\\"flags\\\":{\\\"introWu\\\":false,\\\"introChen\\\":false,\\\"introYao\\\":false,\\\"introDone\\\":false,\\\"speakerChosen\\\":false,\\\"speakerOff\\\":false,\\\"recToYao\\\":false,\\\"recToXing\\\":fal"}
+RESTART {"ch":0,"ev":0,"ls":["jingyuan_proto_v1"]}
+FILE bottom {"lastBottom":637,"lastTop":446,"barTop":679,"overlap":false,"count":16}
+FILE card {"w":143,"h":190,"nameW":125,"nameScrollW":125}
+OVERLAP action/hint vs hotspots ch4 {"action":{"x":206.421875,"y":614,"w":97.578125,"h":44},"hits":[],"hintHits":[]}
+ERRORS none

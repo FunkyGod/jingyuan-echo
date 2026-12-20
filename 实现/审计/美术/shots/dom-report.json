@@ -1,0 +1,594 @@
+{
+  "ending": {
+    "endView": {
+      "scrollH": 1752,
+      "clientH": 1752,
+      "overflowY": "visible"
+    },
+    "docScroll": {
+      "scrollH": 740,
+      "clientH": 740
+    },
+    "restartRect": {
+      "top": 1616.03125,
+      "bottom": 1664.03125
+    },
+    "viewportH": 740
+  },
+  "endingAfterScroll": {
+    "scrollTop": 0,
+    "restartTop": 1616.03125,
+    "restartBottom": 1664.03125
+  },
+  "hotspotOverlap": [
+    {
+      "chapter": 0,
+      "count": 3,
+      "hotspots": [
+        {
+          "label": "全家福",
+          "cx": 54,
+          "cy": 252,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "七把椅子",
+          "cx": 211,
+          "cy": 459,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "老厂照片",
+          "cx": 51,
+          "cy": 355,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    },
+    {
+      "chapter": 1,
+      "count": 8,
+      "hotspots": [
+        {
+          "label": "家族群",
+          "cx": 256,
+          "cy": 141,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "通话记录",
+          "cx": 198,
+          "cy": 414,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "出诊包",
+          "cx": 112,
+          "cy": 540,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "护理站排班",
+          "cx": 266,
+          "cy": 281,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "花房平板",
+          "cx": 234,
+          "cy": 229,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "门磁与场景",
+          "cx": 86,
+          "cy": 363,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "服务通道",
+          "cx": 179,
+          "cy": 585,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "静音的场景",
+          "cx": 147,
+          "cy": 229,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    },
+    {
+      "chapter": 2,
+      "count": 6,
+      "hotspots": [
+        {
+          "label": "周砚的晚安留言库",
+          "cx": 77,
+          "cy": 222,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "同一秒的两条日志",
+          "cx": 186,
+          "cy": 178,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "手表自己走了一趟",
+          "cx": 237,
+          "cy": 385,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "走廊里的两种步频",
+          "cx": 128,
+          "cy": 503,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "周砚的通话记录",
+          "cx": 218,
+          "cy": 296,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "床头柜",
+          "cx": 96,
+          "cy": 385,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    },
+    {
+      "chapter": 3,
+      "count": 5,
+      "hotspots": [
+        {
+          "label": "还亮着的车机",
+          "cx": 230,
+          "cy": 163,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "半开的后备箱",
+          "cx": 96,
+          "cy": 407,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "酒窖维护面板",
+          "cx": 166,
+          "cy": 533,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "维护面板的播放记录",
+          "cx": 128,
+          "cy": 252,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "十七级台阶上的灰",
+          "cx": 58,
+          "cy": 577,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    },
+    {
+      "chapter": 4,
+      "count": 11,
+      "hotspots": [
+        {
+          "label": "2006 年的那条记录",
+          "cx": 96,
+          "cy": 163,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "暂停日志",
+          "cx": 198,
+          "cy": 155,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "删除日志",
+          "cx": 266,
+          "cy": 229,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "母亲旧手机",
+          "cx": 54,
+          "cy": 296,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "出生证明",
+          "cx": 150,
+          "cy": 266,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "顾清和的信",
+          "cx": 234,
+          "cy": 326,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "长姐电脑里的关停申请",
+          "cx": 80,
+          "cy": 414,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "走廊开关与门灯回路",
+          "cx": 160,
+          "cy": 392,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "吴姨的针线盒",
+          "cx": 250,
+          "cy": 444,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "走廊录像断口",
+          "cx": 93,
+          "cy": 540,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "最后一页批注",
+          "cx": 186,
+          "cy": 555,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    },
+    {
+      "chapter": 5,
+      "count": 4,
+      "hotspots": [
+        {
+          "label": "流程单第三项",
+          "cx": 96,
+          "cy": 444,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "屏风后的十七级台阶",
+          "cx": 227,
+          "cy": 266,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "老爷子的轮椅",
+          "cx": 160,
+          "cy": 533,
+          "w": 48,
+          "h": 48,
+          "inCaption": true,
+          "inAction": false,
+          "inNav": false
+        },
+        {
+          "label": "你的风险报告",
+          "cx": 134,
+          "cy": 178,
+          "w": 48,
+          "h": 48,
+          "inCaption": false,
+          "inAction": false,
+          "inNav": false
+        }
+      ],
+      "capTop": 499,
+      "capBottom": 598,
+      "actionTop": 614
+    }
+  ],
+  "type": [
+    {
+      "sel": ".hud-chapter",
+      "fontSize": "14px",
+      "lineHeight": "normal",
+      "color": "rgb(233, 226, 211)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "sel": ".hud-place",
+      "fontSize": "10px",
+      "lineHeight": "normal",
+      "color": "rgba(233, 226, 211, 0.62)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "sel": ".scene-caption",
+      "fontSize": "16px",
+      "lineHeight": "normal",
+      "color": "rgb(233, 226, 211)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "sel": ".scene-caption p",
+      "fontSize": "15px",
+      "lineHeight": "25.5px",
+      "color": "rgba(233, 226, 211, 0.9)",
+      "bg": "rgba(0, 0, 0, 0)"
+    },
+    {
+      "sel": ".loc-btn",
+      "fontSize": "11px",
+      "lineHeight": "normal",
+      "color": "rgb(233, 226, 211)",
+      "bg": "rgba(233, 226, 211, 0.08)"
+    },
+    {
+      "sel": ".chapter-action",
+      "fontSize": "12px",
+      "lineHeight": "normal",
+      "color": "rgba(233, 226, 211, 0.62)",
+      "bg": "rgba(11, 13, 12, 0.8)"
+    },
+    {
+      "sel": ".hint-btn",
+      "fontSize": "11px",
+      "lineHeight": "normal",
+      "color": "rgba(233, 226, 211, 0.62)",
+      "bg": "rgba(11, 13, 12, 0.7)"
+    },
+    {
+      "sel": ".nav-label",
+      "fontSize": "10px",
+      "lineHeight": "normal",
+      "color": "rgb(233, 226, 211)",
+      "bg": "rgba(0, 0, 0, 0)"
+    }
+  ],
+  "buttons": [
+    {
+      "text": "声静",
+      "w": 44,
+      "h": 44
+    },
+    {
+      "text": "诊疗室",
+      "w": 61,
+      "h": 44
+    },
+    {
+      "text": "顾湘房间",
+      "w": 73,
+      "h": 44
+    },
+    {
+      "text": "家族群",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "通话记录",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "出诊包",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "护理站排班",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "花房平板",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "门磁与场景",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "服务通道",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "静音的场景",
+      "w": 48,
+      "h": 48
+    },
+    {
+      "text": "为什么 4",
+      "w": 72,
+      "h": 44
+    },
+    {
+      "text": "还差 11 处",
+      "w": 98,
+      "h": 44
+    },
+    {
+      "text": "现场",
+      "w": 77,
+      "h": 63
+    },
+    {
+      "text": "人物",
+      "w": 77,
+      "h": 63
+    },
+    {
+      "text": "衡",
+      "w": 77,
+      "h": 63
+    },
+    {
+      "text": "卷宗",
+      "w": 77,
+      "h": 63
+    }
+  ]
+}

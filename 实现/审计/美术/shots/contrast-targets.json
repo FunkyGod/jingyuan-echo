@@ -1,0 +1,624 @@
+{
+  "targets": [
+    {
+      "tag": "boot",
+      "sel": ".btn-primary",
+      "x": 22,
+      "y": 654,
+      "w": 276,
+      "h": 48,
+      "color": "rgb(201, 162, 39)",
+      "fs": "14px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-kicker",
+      "x": 22,
+      "y": 388.46875,
+      "w": 276,
+      "h": 15,
+      "color": "rgb(201, 162, 39)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 417.46875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 447.46875,
+      "w": 276,
+      "h": 40.25,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 505.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 545.3125,
+      "w": 276,
+      "h": 27,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch0-card",
+      "sel": ".chapter-hint",
+      "x": 22,
+      "y": 672.3125,
+      "w": 276,
+      "h": 18.6875,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".hud-chapter",
+      "x": 16,
+      "y": 14,
+      "w": 86.234375,
+      "h": 19,
+      "color": "rgb(233, 226, 211)",
+      "fs": "14px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 86.234375,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".loc-btn.is-active",
+      "x": 110.671875,
+      "y": 72,
+      "w": 49.328125,
+      "h": 44,
+      "color": "rgb(233, 226, 211)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".loc-btn:not(.is-active)",
+      "x": 160,
+      "y": 72,
+      "w": 49.328125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".hint-btn",
+      "x": 16,
+      "y": 614,
+      "w": 72.03125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".chapter-action",
+      "x": 214.65625,
+      "y": 614,
+      "w": 89.34375,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch0-scene",
+      "sel": ".nav-label",
+      "x": 33.5,
+      "y": 714,
+      "w": 22,
+      "h": 14,
+      "color": "rgb(233, 226, 211)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch1-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 407.21875,
+      "w": 276,
+      "h": 80.5,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch1-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 377.21875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch1-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 545.3125,
+      "w": 276,
+      "h": 27,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch1-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 505.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch1-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch1-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch1-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 138.875,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch1-scene",
+      "sel": ".chapter-action",
+      "x": 206.421875,
+      "y": 614,
+      "w": 97.578125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch2-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 407.21875,
+      "w": 276,
+      "h": 80.5,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch2-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 377.21875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch2-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 545.3125,
+      "w": 276,
+      "h": 27,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch2-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 505.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch2-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch2-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch2-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 133,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch2-scene",
+      "sel": ".chapter-action",
+      "x": 206.421875,
+      "y": 614,
+      "w": 97.578125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch3-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 407.21875,
+      "w": 276,
+      "h": 80.5,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch3-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 377.21875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch3-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 545.3125,
+      "w": 276,
+      "h": 27,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch3-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 505.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch3-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch3-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch3-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 133,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch3-scene",
+      "sel": ".chapter-action",
+      "x": 206.421875,
+      "y": 614,
+      "w": 97.578125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch4-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 407.21875,
+      "w": 276,
+      "h": 80.5,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch4-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 377.21875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch4-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 545.3125,
+      "w": 276,
+      "h": 27,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch4-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 505.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch4-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch4-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch4-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 117.609375,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch4-scene",
+      "sel": ".chapter-action",
+      "x": 206.421875,
+      "y": 614,
+      "w": 97.578125,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch5-card",
+      "sel": ".chapter-title",
+      "x": 22,
+      "y": 420.46875,
+      "w": 276,
+      "h": 40.25,
+      "color": "rgb(233, 226, 211)",
+      "fs": "35px"
+    },
+    {
+      "tag": "ch5-card",
+      "sel": ".chapter-num",
+      "x": 22,
+      "y": 390.46875,
+      "w": 276,
+      "h": 20,
+      "color": "rgb(201, 162, 39)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch5-card",
+      "sel": ".chapter-quote",
+      "x": 22,
+      "y": 518.3125,
+      "w": 276,
+      "h": 54,
+      "color": "rgba(233, 226, 211, 0.82)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch5-card",
+      "sel": ".chapter-meta",
+      "x": 22,
+      "y": 478.71875,
+      "w": 276,
+      "h": 21.59375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ch5-scene",
+      "sel": ".scene-caption p",
+      "x": 18,
+      "y": 515,
+      "w": 284,
+      "h": 51,
+      "color": "rgba(233, 226, 211, 0.9)",
+      "fs": "15px"
+    },
+    {
+      "tag": "ch5-scene",
+      "sel": ".scene-caption span",
+      "x": 18,
+      "y": 574,
+      "w": 284,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch5-scene",
+      "sel": ".hud-place",
+      "x": 16,
+      "y": 38,
+      "w": 111.0625,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ch5-scene",
+      "sel": ".chapter-action",
+      "x": 214.65625,
+      "y": 614,
+      "w": 89.34375,
+      "h": 44,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "12px"
+    },
+    {
+      "tag": "ending",
+      "sel": ".end-kicker",
+      "x": 22,
+      "y": 0,
+      "w": 276,
+      "h": 14,
+      "color": "rgb(201, 162, 39)",
+      "fs": "10px"
+    },
+    {
+      "tag": "ending",
+      "sel": ".end-title",
+      "x": 22,
+      "y": 26,
+      "w": 276,
+      "h": 44.390625,
+      "color": "rgb(233, 226, 211)",
+      "fs": "37px"
+    },
+    {
+      "tag": "ending",
+      "sel": ".end-text p",
+      "x": 22,
+      "y": 135.765625,
+      "w": 276,
+      "h": 27.296875,
+      "color": "rgba(233, 226, 211, 0.92)",
+      "fs": "14px"
+    },
+    {
+      "tag": "ending",
+      "sel": ".end-small",
+      "x": 22,
+      "y": 88.390625,
+      "w": 276,
+      "h": 37.375,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "11px"
+    },
+    {
+      "tag": "ending",
+      "sel": ".end-stat span",
+      "x": 22,
+      "y": 1531.34375,
+      "w": 21,
+      "h": 14,
+      "color": "rgba(233, 226, 211, 0.62)",
+      "fs": "10px"
+    }
+  ],
+  "shots": {
+    "ch5-card": "bg-ch5-card.png",
+    "ch5-scene": "bg-ch5-scene.png",
+    "ch1-scene": "bg-ch1-scene.png",
+    "ch4-scene": "bg-ch4-scene.png",
+    "ch0-scene": "bg-ch0-scene.png",
+    "ch0-card": "bg-ch0-card.png",
+    "ending": "bg-ending.png",
+    "ending-bottom": "bg-ending-bottom.png"
+  }
+}

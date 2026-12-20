@@ -1,0 +1,27 @@
+const { chromium } = require('../../tests/node_modules/playwright-core');
+const fs=require('fs');const log=[];const say=s=>{log.push(s);console.log(s);};
+(async()=>{
+ const b=await chromium.launch({executablePath:(process.env.CHROME_PATH || 'C:/Program Files/Google/Chrome/Application/chrome.exe'),headless:true,args:['--no-sandbox']});
+ const p=await b.newPage({viewport:{width:320,height:740},deviceScaleFactor:2});
+ await p.goto('http://127.0.0.1:8765/',{waitUntil:'networkidle'});await p.evaluate(()=>localStorage.clear());await p.reload({waitUntil:'networkidle'});
+ const scan=async(tag)=>{const r=await p.evaluate(()=>{const out=[];const seen=new Set();document.querySelectorAll('button,[data-nav]').forEach(e=>{if(seen.has(e))return;seen.add(e);const b=e.getBoundingClientRect();if(b.width<1)return;if(b.width<44||b.height<44)out.push({t:(e.textContent||'').trim().slice(0,12),cls:String(e.className).slice(0,24),w:Math.round(b.width),h:Math.round(b.height)});});return out;});if(r.length)say('TAP<44 '+tag+' '+JSON.stringify(r));else say('TAP ok '+tag);};
+ await scan('start');
+ await p.click('[data-action="new"]');await scan('chapter-card');
+ await p.click('[data-action="enter"]');await scan('scene');
+ await p.click('[data-nav="people"]');await scan('people');
+ await p.click('[data-person="yao"]');await scan('person');
+ await p.click('[data-action="close-modal"]');
+ await p.click('[data-nav="ai"]');await scan('terminal');await p.click('[data-action="close-modal"]');
+ await p.click('[data-nav="file"]');await scan('file');await p.click('[data-action="close-modal"]');
+ await p.evaluate(()=>{const S=window.__game.state();const c=window.__game.chapter(0);['A','B'].forEach(k=>c.scenes[k].hotspots.forEach(h=>{S.seen.hotspots.push(h.id);}));});
+ await p.evaluate(()=>window.__game.openGate());await scan('gate');await p.click('[data-action="close-modal"]');
+ await p.evaluate(()=>{window.__game.startChapter(1,true);window.__game.enterScene();window.__game.openAccusation();});await scan('accuse');
+ const sh=await p.evaluate(()=>{const m=document.getElementById('modal');return{scrollH:m.scrollHeight,vh:innerHeight,scrollable:m.scrollHeight>innerHeight};});
+ say('ACCUSE modal '+JSON.stringify(sh));
+ await p.click('[data-action="close-modal"]');
+ await p.evaluate(()=>{window.__game.startChapter(5,true);const S=window.__game.state();S.evidence.push('E_BIRTH','E_BOARD');Object.assign(S.flags,{guAlly:true,zhaoAlly:true,coveredYao:true});S.counters.trust=3;window.__game.enterScene();window.__game.openFinal();});await scan('final');
+ await p.evaluate(()=>window.__game.chooseFinal('D'));await scan('ending');
+ await p.screenshot({path:(__dirname + '/shots/tapscan-ending.png')});
+ fs.writeFileSync((__dirname + '/tapscan.log'),log.join('\n'));
+ await b.close();
+})();

@@ -1,0 +1,19 @@
+ch0A hotspots=3 遮挡/贴边=[]
+ch0B hotspots=3 遮挡/贴边=[]
+ch1A hotspots=8 遮挡/贴边=[{"id":"h1_bag","cx":112,"cy":540,"outside":false,"nearEdge":false,"hit":["caption"]},{"id":"h1_service","cx":179,"cy":585,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch1B hotspots=3 遮挡/贴边=[]
+ch2A hotspots=6 遮挡/贴边=[{"id":"C2.H4","cx":128,"cy":503,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch2B hotspots=5 遮挡/贴边=[{"id":"C2.HB","cx":160,"cy":533,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch3A hotspots=5 遮挡/贴边=[{"id":"C3.H3","cx":166,"cy":533,"outside":false,"nearEdge":false,"hit":["caption"]},{"id":"C3.H5","cx":58,"cy":577,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch3B hotspots=6 遮挡/贴边=[{"id":"C3.H9","cx":250,"cy":518,"outside":false,"nearEdge":false,"hit":["caption"]},{"id":"C3.H10","cx":176,"cy":133,"outside":false,"nearEdge":false,"hit":["location-switch"]}]
+ch4A hotspots=11 遮挡/贴边=[{"id":"C4.H15","cx":93,"cy":540,"outside":false,"nearEdge":false,"hit":["caption"]},{"id":"C4.H16","cx":186,"cy":555,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch4B hotspots=6 遮挡/贴边=[{"id":"C4.H17","cx":256,"cy":518,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch5A hotspots=4 遮挡/贴边=[{"id":"C5.H3","cx":160,"cy":533,"outside":false,"nearEdge":false,"hit":["caption"]}]
+ch5B hotspots=3 遮挡/贴边=[{"id":"C5.H7","cx":77,"cy":562,"outside":false,"nearEdge":false,"hit":["caption"]}]
+FILE {"cards":9,"lastBottom":1169,"barTop":679,"barH":61,"scrollH":1272,"covered":true,"docW":320,"iw":320}
+PERSON ch4 yao {"photo":389,"vh":740,"scrollH":741,"qs":[{"t":"2006 年那条记录，你","y":537,"h":50},{"t":"那晚我按了暂停。问","y":587,"h":50},{"t":"你要我做什么？问","y":636,"h":50}],"firstQY":537,"visible":3}
+ANSWER yao/q4_yao_2 scrolledBefore=0 after={"top":540,"bottom":652,"h":112,"scrollTop":0,"vh":740} visible=true
+ANSWER he/q4_he_2 scrolledBefore=0 after={"top":540,"bottom":678,"h":138,"scrollTop":0,"vh":740} visible=true
+ANSWER gu/q4_gu_2 scrolledBefore=0 after={"top":540,"bottom":652,"h":112,"scrollTop":0,"vh":740} visible=true
+TOAST overlap {"toast":{"x":80,"y":128,"w":160,"h":58},"hits":["h1_quota"]}
+ERRORS none

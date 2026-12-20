@@ -1,0 +1,30 @@
+MATRIX A opts=ABCD FINAL CHOICE · V1 => END 02 · V1 / 算法正义
+MATRIX B opts=ABCD FINAL CHOICE · V1 => END 03 · V1 / 覆盖
+MATRIX D opts=ABCD FINAL CHOICE · V1 => END 04 · V1 / 妈，我睡不着
+C-true1 => {"title":"在","kicker":"END 01 · V1","smalls":["长姐把流程单折起来，塞进我的口袋。顾湘把信放在桌上。沈昭按下播放键。","结局 N01 · 误判 2 · 被怀疑度 4"],"paras":["我没有拔电源。","我把麦克风推到机柜前面，问了一句话——不是问长姐，也不是问大哥：","「五年前那一夜，你被暂停过三分钟。那三分钟里，你念到哪一句了？」","它沉默了两秒。然后父亲的声音响起来，很慢，像在数东西。","「二〇〇六年三月十一日。录入人：沈知微。内容：母亲深夜外出，三次。」","「该条记录与其余一千八百四十六条存在百分之零点三的冲突。」","「我保留了它。因为没有人让我删除。」","满屋子的人都没有说话。何淑仪手里的佛珠停了，她第一次没有念佛。","「十七条。我往里放了十七条。都是真的。」她顿了一下，「真话最伤人。」","大哥站起来，又坐下。他说：「知远是我叫下去的。我只想让他闭嘴。」","他看了长姐一眼，补了一句：「那盏灯，不是我关的。」","长姐站在屏风边上，流程单从手里滑下去。","「是我。灯是我关的。顾医生和周律师，也是我。」","砚霜把第 7 条的表决票推到桌子中间：「我否决。」","「二十年前，我替大哥做账。那笔账，今天还。」","护理师推着轮椅进来。老爷子看着我们，眨了两下眼。","两下，是「不是」。不是意外，不是它杀的，不是任何一个人单独干的。","然后他又眨了一下。一下，是「是」。是他。是我们。","警察来的时候，天已经亮了。长姐被带走前回头看了我一眼：「关掉它。」","我说：「不。」她说：「那你至少，别再喂它了。」","那天夜里三点，我打开那个米白色的窗口，打了五个字：「妈，我睡不着。」","它回了一个字：「在。」","它不会说「我原谅你」。它只会说「在」。","而这已经是一个死人，能给活人的全部。"],"stats":["5证据","4推论","2误判"]}
+C-false-misjudge3 => 第二个名字
+C-false-suspicion5 => END 05 · V1 / 第二个名字
+C-false-missingDED4 => 第二个名字
+C-true-V2-misjudge1 => END 01 · V2 / 在
+C-false-V2-misjudge2 => 第二个名字
+C-false-V3 => END 05 · V3 / 第二个名字
+C-false-V4 => END 05 · V4 / 第二个名字
+EMATRIX E-full E=true expect=true variant=FINAL CHOICE · V1 opts=ABCDE
+   -> END 06 · V1 / 共犯
+EMATRIX E-noDED56(只有证据) E=true expect=false variant=FINAL CHOICE · V1 opts=ABCDE  ** MISMATCH **
+   -> END 06 · V1 / 共犯
+EMATRIX E-misjudge6 E=true expect=false variant=FINAL CHOICE · V1 opts=ABCDE  ** MISMATCH **
+   -> END 06 · V1 / 共犯
+EMATRIX E-suspicion5 E=true expect=false variant=FINAL CHOICE · V1 opts=ABCDE  ** MISMATCH **
+   -> END 06 · V1 / 共犯
+EMATRIX E-V1缺covered/shielded/voice E=false expect=false variant=FINAL CHOICE · V1 opts=ABCD
+EMATRIX E-trust1 E=false expect=false variant=FINAL CHOICE · V2 opts=ABCD
+EMATRIX E-V2 E=false expect=false variant=FINAL CHOICE · V2 opts=ABCD
+EMATRIX E-V3 E=false expect=false variant=FINAL CHOICE · V3 opts=ABCD
+EMATRIX E-只coveredYao(无shielded/voice) E=true expect=false variant=FINAL CHOICE · V1 opts=ABCDE  ** MISMATCH **
+   -> END 06 · V1 / 共犯
+EMATRIX E-noBirthEvidence E=false expect=false variant=FINAL CHOICE · V1 opts=ABCD
+EMATRIX E-noBoardEvidence E=false expect=false variant=FINAL CHOICE · V1 opts=ABCD
+DED defs [{"k":"DED1","needs":["E_SCENE1","E_CALL1"],"has":true},{"k":"DED2","needs":["E_ECHO","E_WATCH"],"has":true},{"k":"DED3","needs":["E_REGEn","E_MAINT"],"has":true},{"k":"DED4","needs":["E_ORIGIN06","E_DELETE"],"has":true},{"k":"DED5","needs":["E_BIRTH","E_SWITCH"],"has":true},{"k":"DED6","needs":["E_BOARD","E_WILLPAGE"],"has":true}]
+DED earliest [{"k":"DED1","needs":["E_SCENE1","E_CALL1"],"ch":[1,1]},{"k":"DED2","needs":["E_ECHO","E_WATCH"],"ch":[2,2]},{"k":"DED3","needs":["E_REGEn","E_MAINT"],"ch":[3,3]},{"k":"DED4","needs":["E_ORIGIN06","E_DELETE"],"ch":[4,4]},{"k":"DED5","needs":["E_BIRTH","E_SWITCH"],"ch":[4,4]},{"k":"DED6","needs":["E_BOARD","E_WILLPAGE"],"ch":[2,4]}]
+ERRORS none

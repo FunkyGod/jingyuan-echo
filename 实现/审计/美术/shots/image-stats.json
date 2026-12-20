@@ -1,0 +1,186 @@
+[
+  {
+    "name": "scene_ch0_modern",
+    "w": 750,
+    "h": 1000,
+    "meanL": 58.1,
+    "pctNearBlack": 5.1,
+    "pctDarkMid": 52.1,
+    "pctBright": 0
+  },
+  {
+    "name": "scene_ch1",
+    "w": 750,
+    "h": 1000,
+    "meanL": 53.8,
+    "pctNearBlack": 0,
+    "pctDarkMid": 65.5,
+    "pctBright": 0.1
+  },
+  {
+    "name": "scene_ch2",
+    "w": 750,
+    "h": 1000,
+    "meanL": 30.6,
+    "pctNearBlack": 11.3,
+    "pctDarkMid": 78.6,
+    "pctBright": 0
+  },
+  {
+    "name": "scene_ch3",
+    "w": 750,
+    "h": 1000,
+    "meanL": 37.6,
+    "pctNearBlack": 27.9,
+    "pctDarkMid": 57.8,
+    "pctBright": 0
+  },
+  {
+    "name": "scene_ch4",
+    "w": 750,
+    "h": 1000,
+    "meanL": 31.1,
+    "pctNearBlack": 0.7,
+    "pctDarkMid": 92.3,
+    "pctBright": 0
+  },
+  {
+    "name": "scene_ch5",
+    "w": 750,
+    "h": 1000,
+    "meanL": 32.5,
+    "pctNearBlack": 13.9,
+    "pctDarkMid": 78.2,
+    "pctBright": 0.1
+  },
+  {
+    "name": "scene_study",
+    "w": 750,
+    "h": 1000,
+    "meanL": 31.1,
+    "pctNearBlack": 0.7,
+    "pctDarkMid": 92.3,
+    "pctBright": 0
+  },
+  {
+    "name": "hall_factory",
+    "w": 260,
+    "h": 280,
+    "meanL": 70.2,
+    "pctNearBlack": 0,
+    "pctDarkMid": 28.6,
+    "pctBright": 0
+  },
+  {
+    "name": "tex_rain",
+    "w": 750,
+    "h": 750,
+    "meanL": 66.2,
+    "pctNearBlack": 0,
+    "pctDarkMid": 26.7,
+    "pctBright": 0
+  },
+  {
+    "name": "tex_wall",
+    "w": 750,
+    "h": 750,
+    "meanL": 58.6,
+    "pctNearBlack": 0,
+    "pctDarkMid": 40.3,
+    "pctBright": 0
+  },
+  {
+    "name": "char_yaoqiu",
+    "error": "EncodingError: The source image cannot be decoded."
+  },
+  {
+    "name": "char_yanqiu",
+    "w": 600,
+    "h": 800,
+    "meanL": 58.7,
+    "pctNearBlack": 0,
+    "pctDarkMid": 73.4,
+    "pctBright": 0
+  },
+  {
+    "name": "char_zhiyao",
+    "w": 600,
+    "h": 800,
+    "meanL": 49.3,
+    "pctNearBlack": 0,
+    "pctDarkMid": 82.7,
+    "pctBright": 0
+  },
+  {
+    "name": "char_zhixing",
+    "w": 600,
+    "h": 800,
+    "meanL": 54.5,
+    "pctNearBlack": 0,
+    "pctDarkMid": 77.6,
+    "pctBright": 0
+  },
+  {
+    "name": "char_guxiang",
+    "w": 600,
+    "h": 800,
+    "meanL": 71.1,
+    "pctNearBlack": 0,
+    "pctDarkMid": 51.2,
+    "pctBright": 0
+  },
+  {
+    "name": "char_chenchi",
+    "w": 600,
+    "h": 800,
+    "meanL": 61.7,
+    "pctNearBlack": 0,
+    "pctDarkMid": 53.1,
+    "pctBright": 0
+  },
+  {
+    "name": "char_heshuyi",
+    "w": 600,
+    "h": 800,
+    "meanL": 59.3,
+    "pctNearBlack": 0,
+    "pctDarkMid": 71.6,
+    "pctBright": 0
+  },
+  {
+    "name": "char_shenzhao",
+    "w": 600,
+    "h": 800,
+    "meanL": 46.3,
+    "pctNearBlack": 0,
+    "pctDarkMid": 86.1,
+    "pctBright": 0
+  },
+  {
+    "name": "ev_photo",
+    "w": 800,
+    "h": 800,
+    "meanL": 64.6,
+    "pctNearBlack": 3.2,
+    "pctDarkMid": 51.1,
+    "pctBright": 0.1
+  },
+  {
+    "name": "ev_print2006",
+    "w": 800,
+    "h": 800,
+    "meanL": 77.6,
+    "pctNearBlack": 0.3,
+    "pctDarkMid": 38.5,
+    "pctBright": 0.4
+  },
+  {
+    "name": "ev_birth",
+    "w": 800,
+    "h": 800,
+    "meanL": 85.6,
+    "pctNearBlack": 4.1,
+    "pctDarkMid": 19.3,
+    "pctBright": 0
+  }
+]
